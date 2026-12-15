@@ -189,6 +189,7 @@
 
 /* ── METRICS ROW ─────────────────────────────────────────── */
 .pf-card-metrics {
+  flex-wrap: wrap;
   display: flex;
   gap: 1.5rem;
   padding: 0.875rem 0;
@@ -864,6 +865,11 @@
     grid-template-columns: 1fr;
   }
 
+  .pf-card-img-link {
+    max-height: 350px;
+    border-bottom: 1px solid var(--border);
+  }
+
   .pf-card-img {
     height: 240px;
     min-height: unset;
@@ -1120,5 +1126,41 @@
     justify-content: space-between;
     gap: 0;
     padding: 1rem 1.25rem;
+  }
+}
+
+/* ── SQUARE IMAGE WITH SCROLL-UP PAN EFFECT ─────────────── */
+/*
+   .pf-card-img--scroll  →  square container, JS animates translateY.
+   See neo-main.js → initScrollPan() for the duration calculation.
+*/
+
+.pf-card-img--scroll {
+  aspect-ratio: 1 / 1;
+  min-height: unset;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.pf-card-img--scroll img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  object-fit: unset;
+  transform: translateY(0);
+  will-change: transform;
+  transition: transform 0s;
+}
+
+/* Responsive: drop aspect-ratio on tablet/mobile, cap height instead */
+@media (max-width: 1024px) {
+  .pf-card-img--scroll {
+    aspect-ratio: unset;
+    height: 100%;
+    max-height: 350px;
+    min-height: unset;
   }
 }

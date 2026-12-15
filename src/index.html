@@ -14,9 +14,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/neo-style.css">
-  <!-- Favicon — replace /favicon.ico with your actual icon file path -->
-  <link rel="icon" type="image/x-icon" href="/favicon.ico">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <!-- Open Graph / Social sharing -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://codeneo.dev/">
@@ -68,7 +66,6 @@
         <a href="#about" class="nav-link">About</a>
         <a href="#services" class="nav-link">Services</a>
         <a href="portfolio.html" class="nav-link">Portfolio</a>
-        <a href="#pricing" class="nav-link">Pricing</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
       <a href="#contact" class="btn btn-primary header-cta">Hire Me</a>
@@ -90,7 +87,6 @@
       <a href="#about" class="mobile-nav-link">About</a>
       <a href="#services" class="mobile-nav-link">Services</a>
       <a href="portfolio.html" class="mobile-nav-link">Portfolio</a>
-      <a href="#pricing" class="mobile-nav-link">Pricing</a>
       <a href="#contact" class="mobile-nav-link">Contact</a>
       <a href="#contact" class="btn btn-primary mobile-cta">Hire Me</a>
     </nav>
@@ -122,7 +118,7 @@
           </p>
 
           <div class="hero-actions fade-in-up" style="--delay:0.3s">
-            <a href="#portfolio" class="btn btn-outline">See How I Work</a>
+            <a href="#portfolio" class="btn btn-outline">View Featured Work</a>
             <a href="book.html" class="btn btn-primary">Book a 20-Min Call</a>
           </div>
         </div>
@@ -138,7 +134,7 @@
                 <path d="M15 68c0-13.807 11.193-25 25-25s25 11.193 25 25" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
                 <circle cx="40" cy="30" r="8" fill="var(--accent)" opacity="0.4"/>
               </svg> -->
-                <img src="img/uddhav-neo.jpeg" alt="uddhav image">
+                <img src="img/uddhav-neo.jpeg" alt="Uddhav Shrimali">
               </div>
             </div>
             <span class="text-accent">Uddhav Shrimali</span>
@@ -458,31 +454,145 @@
       <div class="portfolio-filter reveal">
         <button class="filter-btn active" data-filter="all">ALL</button>
         <button class="filter-btn" data-filter="fullstack">FULL-STACK</button>
-        <button class="filter-btn" data-filter="plugin">PLUGIN DEV</button>
+        <button class="filter-btn" data-filter="wordpress">WORDPRESS</button>
+        <button class="filter-btn" data-filter="woocommerce">WOOCOMMERCE</button>
       </div>
 
       <!-- Projects Grid -->
       <div class="portfolio-grid" id="portfolio-grid">
 
+        <!-- 1. ToolNest -->
         <article class="project-card reveal" data-cat="fullstack">
-          <div class="project-img" style="background:linear-gradient(135deg,#0a1a2a,#0d2137)">
-            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=600&fit=crop"
-              alt="ToolNest free online tools" loading="lazy">
+          <div class="project-img project-img--scroll">
+            <img src="img/project/toolnest-preview.svg" alt="ToolNest browser tools interface illustration" loading="lazy">
             <div class="project-overlay">
               <span class="project-cat-badge">FULL-STACK</span>
             </div>
           </div>
           <div class="project-info">
             <h3 class="project-title">ToolNest — Free Online Tools</h3>
-            <p class="project-desc">67 free browser-based tools for images, PDFs, text, and developer utilities.
-              Next.js, fully client-side — no signup, no file ever hits a server. Built and maintained solo.</p>
+            <p class="project-desc">A collection of browser-based tools for PDFs, images, text, and developer utilities. Processing happens in the browser, so files stay on the user's device.</p>
             <div class="project-tags">
               <span class="ptag">Next.js</span>
               <span class="ptag">TypeScript</span>
               <span class="ptag">Vercel</span>
             </div>
-            <a href="https://tool-nest-virid.vercel.app/" target="_blank" rel="noopener" class="project-link">Visit Live
-              Site
+            <a href="https://tool-nest-virid.vercel.app/" target="_blank" rel="noopener" class="project-link">Visit Live Site
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M7 17L17 7M7 7h10v10" />
+              </svg></a>
+          </div>
+        </article>
+
+        <!-- 2. MGR -->
+        <article class="project-card reveal" data-cat="wordpress">
+          <div class="project-img project-img--scroll">
+            <img src="img/project/mgr (1).png" alt="MGR UK Management Consulting" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-cat-badge">WORDPRESS</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">MGR — UK Management Consulting</h3>
+            <p class="project-desc">Custom WordPress site for a UK management consulting firm — performance-optimised with lead-capture integration.</p>
+            <div class="project-tags">
+              <span class="ptag">WordPress</span>
+              <span class="ptag">PHP</span>
+              <span class="ptag">ACF</span>
+            </div>
+            <a href="https://www.mgr.co.uk/" target="_blank" rel="noopener" class="project-link">Visit Live Site
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M7 17L17 7M7 7h10v10" />
+              </svg></a>
+          </div>
+        </article>
+
+        <!-- 3. Fokus Nordic -->
+        <article class="project-card reveal" data-cat="wordpress">
+          <div class="project-img project-img--scroll">
+            <img src="img/project/Fokus-Nordic.png" alt="Fokus Nordic" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-cat-badge">WORDPRESS</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Fokus Nordic</h3>
+            <p class="project-desc">Modern Scandinavian-style WordPress website with clean design, fast performance, and flexible content management.</p>
+            <div class="project-tags">
+              <span class="ptag">WordPress</span>
+              <span class="ptag">PHP</span>
+              <span class="ptag">Custom Theme</span>
+            </div>
+            <a href="https://fokusnordic.com/" target="_blank" rel="noopener" class="project-link">Visit Live Site
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M7 17L17 7M7 7h10v10" />
+              </svg></a>
+          </div>
+        </article>
+
+        <!-- 4. Sing Tehus -->
+        <article class="project-card reveal" data-cat="woocommerce">
+          <div class="project-img project-img--scroll">
+            <img src="img/project/compressed-Sing-Tehus-Premium-Tea-Teaware.png" alt="Sing Tehus Premium Tea" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-cat-badge">WOOCOMMERCE</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Sing Tehus — Premium Tea &amp; Teaware</h3>
+            <p class="project-desc">WooCommerce store for a premium tea brand — custom product pages and checkout optimisation.</p>
+            <div class="project-tags">
+              <span class="ptag">WooCommerce</span>
+              <span class="ptag">WordPress</span>
+              <span class="ptag">PHP</span>
+            </div>
+            <a href="https://singtehus.com/" target="_blank" rel="noopener" class="project-link">Visit Live Site
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M7 17L17 7M7 7h10v10" />
+              </svg></a>
+          </div>
+        </article>
+
+        <!-- 5. GWM Lebanon -->
+        <article class="project-card reveal" data-cat="wordpress">
+          <div class="project-img project-img--scroll">
+            <img src="img/project/GWM-lebanon.png" alt="GWM Lebanon Automotive" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-cat-badge">WORDPRESS</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">GWM Lebanon — Automotive</h3>
+            <p class="project-desc">WordPress site for GWM's Lebanon dealership — vehicle listings, model pages, and test drive booking.</p>
+            <div class="project-tags">
+              <span class="ptag">WordPress</span>
+              <span class="ptag">PHP</span>
+              <span class="ptag">Custom Post Types</span>
+            </div>
+            <a href="https://gwm-lebanon.com/" target="_blank" rel="noopener" class="project-link">Visit Live Site
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M7 17L17 7M7 7h10v10" />
+              </svg></a>
+          </div>
+        </article>
+
+        <!-- 6. Scrapingdog -->
+        <article class="project-card reveal" data-cat="fullstack">
+          <div class="project-img project-img--scroll">
+            <img src="img/project/Scrapingdog.png" alt="Scrapingdog Web Scraping API" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-cat-badge">FULL-STACK</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Scrapingdog — Web Scraping API</h3>
+            <p class="project-desc">Frontend and landing page work for a web scraping API SaaS — developer-focused marketing site with conversion optimisation.</p>
+            <div class="project-tags">
+              <span class="ptag">JavaScript</span>
+              <span class="ptag">CSS</span>
+              <span class="ptag">SaaS</span>
+            </div>
+            <a href="https://www.scrapingdog.com/" target="_blank" rel="noopener" class="project-link">Visit Live Site
               <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path d="M7 17L17 7M7 7h10v10" />
               </svg></a>
@@ -511,7 +621,8 @@
         <div class="pricing-card reveal">
           <div class="pricing-header">
             <h3 class="pricing-name">SITE DIAGNOSTIC</h3>
-            <div class="pricing-price"><span class="price-currency">$</span><span class="price-amount">95</span></div>
+            <div class="pricing-price"><span class="price-currency">$</span><span class="price-amount">10</span><span
+                class="price-suffix">/hr</span></div>
             <p class="pricing-ideal">For a site that needs a clear review before you decide what to build, improve, or fix</p>
           </div>
           <ul class="pricing-features">
@@ -528,8 +639,8 @@
         <div class="pricing-card pricing-card--popular reveal">
           <div class="pricing-header">
             <h3 class="pricing-name">WORDPRESS BUILD &amp; CUSTOM WORK</h3>
-            <div class="pricing-price"><span class="price-currency">$</span><span class="price-amount">250</span><span
-                class="price-suffix">–900</span></div>
+            <div class="pricing-price"><span class="price-currency">$</span><span class="price-amount">25</span><span
+                class="price-suffix">/hr</span></div>
             <p class="pricing-ideal">For a new website, a redesign, or a specific feature that fits your workflow</p>
           </div>
           <ul class="pricing-features">
@@ -548,7 +659,8 @@
         <div class="pricing-card reveal">
           <div class="pricing-header">
             <h3 class="pricing-name">WORDPRESS SUPPORT</h3>
-            <div class="pricing-price"><span class="price-currency">$</span><span class="price-amount">450</span></div>
+            <div class="pricing-price"><span class="price-currency">$</span><span class="price-amount">30</span><span
+                class="price-suffix">/hr</span></div>
             <p class="pricing-ideal">For existing websites that need maintenance, migration, troubleshooting, or improvements</p>
           </div>
           <ul class="pricing-features">
@@ -649,30 +761,6 @@
     </div>
   </section>
 
-  <!-- ══ CTA BANNER ═════════════════════════════════════════════════════════════ -->
-  <section class="cta-banner">
-    <div class="cta-banner-bg"></div>
-    <div class="container">
-      <div class="cta-banner-inner reveal">
-        <div class="cta-banner-email">
-          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-            <polyline points="22,6 12,13 2,6" />
-          </svg>
-          <a href="mailto:shrimaliuddhav@gmail.com">shrimaliuddhav@gmail.com</a>
-        </div>
-        <h2 class="cta-banner-title">READY TO BUILD YOUR<br><span>DREAM WEBSITE?</span></h2>
-        <p class="cta-banner-desc">Transform your vision into a stunning digital reality. Let's create something
-          extraordinary that drives real results for your business.</p>
-        <div class="cta-banner-badges">
-          <span>⚡ FAST DELIVERY</span>
-          <span>✓ QUALITY WORK</span>
-          <span>😊 HAPPY CLIENTS</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- ══ FOOTER ════════════════════════════════════════════════════════════════ -->
   <footer class="site-footer">
     <div class="container">
@@ -723,7 +811,6 @@
             <li><a href="#about">About</a></li>
             <li><a href="#services">Services</a></li>
             <li><a href="portfolio.html">Portfolio</a></li>
-            <li><a href="#pricing">Pricing</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
@@ -766,6 +853,7 @@
   </footer>
 
   <script src="js/neo-main.js"></script>
+  <script src="js/portfolio-filter.js"></script>
   <!-- Tally form embed script — handles dynamic height and iframe initialization -->
   <script async src="https://tally.so/widgets/embed.js"></script>
   <!-- Vercel Speed Insights & Analytics -->

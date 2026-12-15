@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://codeneo.dev/sitemap.xml
