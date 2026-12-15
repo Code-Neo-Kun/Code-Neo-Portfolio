@@ -1,6 +1,6 @@
 /* ── Portfolio filter ── */
 const filterBtns = document.querySelectorAll('.filter-btn');
-const portCards  = document.querySelectorAll('.port-card');
+const portCards = document.querySelectorAll('.project-card');
 
 filterBtns.forEach(btn => {
   btn.addEventListener('click', () => {

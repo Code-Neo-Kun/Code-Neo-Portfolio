@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="background" x1="120" y1="80" x2="1080" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#070b14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="360" y1="245" x2="835" y2="565" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fb923c"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="36" fill="url(#background)"/>
+  <circle cx="1010" cy="145" r="205" fill="#f97316" opacity=".08"/>
+  <circle cx="180" cy="730" r="230" fill="#fb923c" opacity=".06"/>
+  <rect x="124" y="106" width="952" height="588" rx="24" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <path d="M124 130a24 24 0 0 1 24-24h904a24 24 0 0 1 24 24v54H124v-54Z" fill="#1f2937"/>
+  <circle cx="162" cy="145" r="8" fill="#f97316"/>
+  <circle cx="190" cy="145" r="8" fill="#64748b"/>
+  <circle cx="218" cy="145" r="8" fill="#64748b"/>
+  <text x="164" y="258" fill="#fb923c" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3">FREE BROWSER TOOLS</text>
+  <text x="164" y="326" fill="#f8fafc" font-family="Arial, sans-serif" font-size="58" font-weight="700">ToolNest</text>
+  <text x="164" y="372" fill="#94a3b8" font-family="Arial, sans-serif" font-size="23">Useful utilities. Private by design.</text>
+  <rect x="164" y="422" width="210" height="114" rx="14" fill="#1f2937" stroke="#374151"/>
+  <rect x="395" y="422" width="210" height="114" rx="14" fill="#1f2937" stroke="#374151"/>
+  <rect x="626" y="422" width="210" height="114" rx="14" fill="#1f2937" stroke="#374151"/>
+  <rect x="857" y="422" width="175" height="114" rx="14" fill="#1f2937" stroke="#374151"/>
+  <rect x="184" y="446" width="34" height="34" rx="10" fill="url(#accent)"/>
+  <path d="M194 455h14v16h-14zM197 451h14v16" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="415" y="446" width="34" height="34" rx="10" fill="url(#accent)"/>
+  <path d="M425 456h14v14h-14zM425 461h14" stroke="#fff" stroke-width="2"/>
+  <rect x="646" y="446" width="34" height="34" rx="10" fill="url(#accent)"/>
+  <path d="m655 454-5 9 5 9m15-18 5 9-5 9m-4-20-5 22" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="877" y="446" width="34" height="34" rx="10" fill="url(#accent)"/>
+  <path d="M887 463h14m-7-7v14" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="184" y="510" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="18" font-weight="600">PDF</text>
+  <text x="415" y="510" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="18" font-weight="600">Images</text>
+  <text x="646" y="510" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="18" font-weight="600">Developer</text>
+  <text x="877" y="510" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="18" font-weight="600">More</text>
+  <text x="164" y="625" fill="#64748b" font-family="Arial, sans-serif" font-size="17">Tools run in your browser — files stay on your device.</text>
+</svg>
