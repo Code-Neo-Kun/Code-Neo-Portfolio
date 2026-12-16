@@ -501,17 +501,8 @@ select {
   color: var(--accent);
 }
 
-.hero-intro {
-  font-size: 1.15rem;
-  font-weight: 600;
-  color: var(--text);
-  line-height: 1.55;
-  max-width: 520px;
-  margin-bottom: 0.75rem;
-}
-
 .hero-subtitle {
-  font-size: 0.98rem;
+  font-size: 1.05rem;
   color: var(--text-3);
   line-height: 1.75;
   max-width: 520px;
@@ -534,7 +525,7 @@ select {
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-xl);
-  padding: 2.5rem 1.5rem;
+  padding: 1rem;
   width: 100%;
   max-width: 380px;
   display: flex;
