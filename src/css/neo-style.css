@@ -534,7 +534,7 @@ select {
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-xl);
-  padding: 2.5rem;
+  padding: 2.5rem 1.5rem;
   width: 100%;
   max-width: 380px;
   display: flex;
@@ -588,24 +588,25 @@ select {
 
 .hero-stats-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
   width: 100%;
 }
 
 .hero-stat {
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 0.25rem;
-  padding: 1rem 0.5rem;
+  padding: 1rem 0.25rem;
   background: var(--bg-1);
   border-radius: var(--radius);
   border: 1px solid var(--border);
 }
 
 .hero-stat-num {
-  font-size: 1.5rem;
+  font-size: 1.35rem;
   font-weight: 800;
   color: var(--accent);
   letter-spacing: -0.03em;
@@ -613,11 +614,15 @@ select {
 }
 
 .hero-stat-label {
+  display: block;
+  width: 100%;
   font-size: 0.65rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--text-4);
+  text-align: center;
+  overflow-wrap: anywhere;
 }
 
 /* ── TICKER ──────────────────────────────────────────────── */
